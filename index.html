@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velorah® | Where dreams rise</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <main>
+        <!-- Video Background -->
+        <div class="video-bg">
+            <video autoplay loop muted playsinline>
+                <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260314_131748_f2ca2a28-fed7-44c8-b9a9-bd9acdd5ec31.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+
+        <!-- Navigation -->
+        <nav>
+            <a href="#" class="logo" data-view="home">Velorah<sup>®</sup></a>
+            
+            <div class="nav-links">
+                <button class="nav-link active" data-view="home">Home</button>
+                <button class="nav-link" data-view="studio">Studio</button>
+                <button class="nav-link" data-view="about">About</button>
+                <button class="nav-link" data-view="journal">Journal</button>
+                <button class="nav-link" data-view="contact">Reach Us</button>
+            </div>
+
+            <button class="btn-contact-nav liquid-glass" data-view="contact">Contact</button>
+        </nav>
+
+        <!-- Home Section -->
+        <section id="home" class="home-section active">
+            <h1 class="home-title animate-fade-rise">
+                Where <em class="text-muted-foreground/60">dreams</em> rise <br>
+                <em class="text-muted-foreground/60">through the silence.</em>
+            </h1>
+            
+            <p class="home-desc animate-fade-rise-delay">
+                We're designing tools for deep thinkers, bold creators, and quiet rebels. 
+                Amid the chaos, we build digital spaces for sharp focus and inspired work.
+            </p>
+
+            <button class="btn-hero liquid-glass animate-fade-rise-delay-2" data-view="studio">
+                Begin Journey
+            </button>
+        </section>
+
+        <!-- Studio Section -->
+        <section id="studio">
+            <div class="text-center mb-20 animate-fade-rise">
+                <h2 class="text-7xl mb-6">The Studio</h2>
+                <p class="text-muted-foreground text-lg font-light max-w-2xl mx-auto">
+                    Our workspace is a sanctuary for digital craft. We specialize in building tools that empower the next generation of creators.
+                </p>
+            </div>
+
+            <div class="studio-grid animate-fade-rise-delay">
+                <div class="studio-card liquid-glass">
+                    <div class="icon-box">
+                        <i data-lucide="arrow-right"></i>
+                    </div>
+                    <h3 class="text-2xl">Creative Direction</h3>
+                    <p class="text-muted-foreground font-light">Defining visual languages that speak through silence and clarity.</p>
+                </div>
+                <div class="studio-card liquid-glass">
+                    <div class="icon-box">
+                        <i data-lucide="arrow-right"></i>
+                    </div>
+                    <h3 class="text-2xl">Digital Architecture</h3>
+                    <p class="text-muted-foreground font-light">Building robust, scalable systems with a focus on user experience.</p>
+                </div>
+                <div class="studio-card liquid-glass">
+                    <div class="icon-box">
+                        <i data-lucide="arrow-right"></i>
+                    </div>
+                    <h3 class="text-2xl">Brand Identity</h3>
+                    <p class="text-muted-foreground font-light">Crafting unique stories that resonate with deep thinkers and rebels.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="about-grid animate-fade-rise">
+                <div class="about-content">
+                    <h2 class="text-6xl">Our Story</h2>
+                    <div class="text-muted-foreground text-lg font-light" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                        <p>Velorah was born from the belief that the loudest voices aren't always the most meaningful. In a world of constant noise, we chose the path of intentionality.</p>
+                        <p>We are a collective of designers, engineers, and philosophers who believe that technology should be a bridge to focus, not a distraction from it.</p>
+                        <p>Every pixel we place and every line of code we write is a step toward a more thoughtful digital future.</p>
+                    </div>
+                    <button class="mission-link" data-view="contact">
+                        Join our mission <i data-lucide="chevron-right"></i>
+                    </button>
+                </div>
+                <div class="about-image-container liquid-glass">
+                    <img src="https://picsum.photos/seed/velorah-about/800/1000" alt="Velorah Studio">
+                </div>
+            </div>
+        </section>
+
+        <!-- Journal Section -->
+        <section id="journal">
+            <div class="text-center mb-20 animate-fade-rise">
+                <h2 class="text-6xl mb-6">The Journal</h2>
+                <p class="text-muted-foreground text-lg font-light">Thoughts on design, focus, and the digital void.</p>
+            </div>
+
+            <div class="journal-list animate-fade-rise-delay">
+                <div class="journal-item">
+                    <div class="journal-meta">
+                        <span>March 24, 2024</span>
+                        <span class="journal-category">Design</span>
+                    </div>
+                    <h3 class="text-4xl">The Power of Intentional Silence in UX</h3>
+                </div>
+                <div class="journal-item">
+                    <div class="journal-meta">
+                        <span>March 12, 2024</span>
+                        <span class="journal-category">Philosophy</span>
+                    </div>
+                    <h3 class="text-4xl">Building for the Quiet Rebel</h3>
+                </div>
+                <div class="journal-item">
+                    <div class="journal-meta">
+                        <span>February 28, 2024</span>
+                        <span class="journal-category">Productivity</span>
+                    </div>
+                    <h3 class="text-4xl">Minimalism as a Tool for Deep Work</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="text-center mb-20 animate-fade-rise">
+                <h2 class="text-6xl mb-6">Reach Us</h2>
+                <p class="text-muted-foreground text-lg font-light">Let's build something that matters.</p>
+            </div>
+
+            <form class="contact-form animate-fade-rise-delay" onsubmit="event.preventDefault()">
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="Your name">
+                    </div>
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Your email">
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="Tell us about your project..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit liquid-glass">
+                    Send Message <i data-lucide="send"></i>
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
